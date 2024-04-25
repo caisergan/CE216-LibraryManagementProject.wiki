@@ -16,7 +16,7 @@
 
 
 ## Features
-> Book Management: *Users can create, edit, delete, and update book information within their personal library.*
+> Book Management: *Users can create, edit, delete, and update book information within their personal library. Information such as title, author, publisher, ISBN, and additional metadata can be stored and organized.*
 
 > Search Functionality: *Users have the ability to look up books using various criteria such as title, author, publisher, and ISBN.*
 
@@ -26,22 +26,8 @@
 
 > Rating System: *The library system includes a built-in rating system for users to evaluate and organize their collection.*
 
-## Features Vol2
-Book Management: >Users can create, edit, delete, and update book information within their personal library. Information such as title, author, publisher, ISBN, and additional metadata can be stored and organized.
-Search Functionality: >Robust search capabilities allow users to locate books within their collection using various criteria such as title, author, publisher, and ISBN.
-Data Import and Export:
-Support for importing and exporting book data in JSON format simplifies sharing and management of book collections across different systems.
-Multilingual Support:
-The software handles books in multiple languages, with a focus on managing books in both English and other languages according to the user's collection preferences.
-Rating System:
-A built-in rating system enables users to evaluate and organize their book collection based on personal preferences and user-generated feedback.
-User Interface:
-The intuitive user interface, built using JavaFX, provides a seamless experience for interacting with the library system.
-Offline Operation:
-The software operates offline, ensuring accessibility and functionality even in environments with limited or no internet connectivity.
-Platform Compatibility:
-Developed for usage on Windows desktops, the application caters to a wide range of users within university settings or personal environments.
-Language Support:
-The user interface of the application is available in both English and Turkish languages to accommodate diverse user demographics and preferences.
+>User Interface: *The intuitive user interface, built using JavaFX, provides a seamless experience for interacting with the library system.*
+
+>Offline Operation:*The software operates offline, ensuring accessibility and functionality even in environments with limited or no internet connectivity.*
 
 
