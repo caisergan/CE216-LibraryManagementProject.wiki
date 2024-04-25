@@ -11,7 +11,7 @@
 
 
 ## Features
-> *Book Management:* Users can create, edit, delete, and update book information within their personal library.
+> **Book Management:** Users can create, edit, delete, and update book information within their personal library.
 
 > Search Functionality: Users have the ability to look up books using various criteria such as title, author, publisher, and ISBN.
 
