@@ -1,7 +1,7 @@
 # Welcome to the CE216-LibraryManagementProject
 ***
 ## About the Library System Software
-> "Library System Software" is a dedicated and standalone desktop application designed to meet the needs of readers. This application is designed to work offline and is used to manage personal libraries efficiently.
+> *"Library System Software" is a dedicated and standalone desktop application designed to meet the needs of readers. This application is designed to work offline and is used to manage personal libraries efficiently.*
 
 
 ## Meet The Team
@@ -11,15 +11,15 @@
 
 
 ## Features
-> **Book Management:** Users can create, edit, delete, and update book information within their personal library.
+> Book Management: *Users can create, edit, delete, and update book information within their personal library.*
 
-> Search Functionality: Users have the ability to look up books using various criteria such as title, author, publisher, and ISBN.
+> Search Functionality: *Users have the ability to look up books using various criteria such as title, author, publisher, and ISBN.*
 
-> Data Import and Export: The system supports importing and exporting book data in JSON format, simplifying book collection management and sharing.
+> Data Import and Export: *The system supports importing and exporting book data in JSON format, simplifying book collection management and sharing.*
 
-> Multilingual Support: The application is designed to handle books in multiple languages, with a focus on managing books in both English and other languages according to the user's collection.
+> Multilingual Support: *The application is designed to handle books in multiple languages, with a focus on managing books in both English and other languages according to the user's collection.*
 
-> Rating System: The library system includes a built-in rating system for users to evaluate and organize their collection
+> Rating System: *The library system includes a built-in rating system for users to evaluate and organize their collection.*
 
 
 
