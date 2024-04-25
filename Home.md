@@ -27,11 +27,8 @@
 > Rating System: *The library system includes a built-in rating system for users to evaluate and organize their collection.*
 
 ## Features Vol2
-Book Management:
-Users can create, edit, delete, and update book information within their personal library.
-Information such as title, author, publisher, ISBN, and additional metadata can be stored and organized.
-Search Functionality:
-Robust search capabilities allow users to locate books within their collection using various criteria such as title, author, publisher, and ISBN.
+Book Management: >Users can create, edit, delete, and update book information within their personal library. Information such as title, author, publisher, ISBN, and additional metadata can be stored and organized.
+Search Functionality: >Robust search capabilities allow users to locate books within their collection using various criteria such as title, author, publisher, and ISBN.
 Data Import and Export:
 Support for importing and exporting book data in JSON format simplifies sharing and management of book collections across different systems.
 Multilingual Support:
