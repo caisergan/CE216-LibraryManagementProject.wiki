@@ -31,7 +31,7 @@
 
 * **User Interface:** *The intuitive user interface, built using JavaFX, provides a seamless experience for interacting with the library system.*
 
-* **Offline Operation:***The software operates offline, ensuring accessibility and functionality even in environments with limited or no internet connectivity.*
+* **Offline Operation:** *The software operates offline, ensuring accessibility and functionality even in environments with limited or no internet connectivity.*
 
 
 
