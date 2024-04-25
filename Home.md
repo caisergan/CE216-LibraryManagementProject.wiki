@@ -12,9 +12,13 @@
 
 ## Features
 > Book Management: Users can create, edit, delete, and update book information within their personal library.
+
 > Search Functionality: Users have the ability to look up books using various criteria such as title, author, publisher, and ISBN.
+
 > Data Import and Export: The system supports importing and exporting book data in JSON format, simplifying book collection management and sharing.
+
 > Multilingual Support: The application is designed to handle books in multiple languages, with a focus on managing books in both English and other languages according to the user's collection.
+
 > Rating System: The library system includes a built-in rating system for users to evaluate and organize their collection
 
 
